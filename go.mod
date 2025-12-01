@@ -1,4 +1,4 @@
-module github.com/saiset-co/sai-storage-mongo
+module github.com/KiraCore/sai-storage-mongo
 
 go 1.21
 
